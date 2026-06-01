@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us!</title>
+    <link rel="stylesheet"href="style.css">
+    <style>
+        #choose{
+            width: 150px;
+            height:30px;
+        }
+        #best{
+            background-color: gold;
+        }
+    </style>
+</head>
+<body>
+    <!--Button for Navigation to other tabs-->
+    <h1>Contact Us/Feedback</h1>
+    <a href="index.html" ><button>Home</button></a>
+    <a href="food.html"><button>Nutrition</button></a>
+    <a href="Exercise.html"><button>Exercise</button></a>
+    <a href="contact.html"><button>Contact</button></a>
+    <br><br>
+    <img src="contact.png" alt = "contact us">
+    <h1>Get in Touch:</h1>
+    <form>
+    <label>Name: <input type="text" placeholder="your name"></label>
+    <br><br>
+    <label>Email: <input type="text" placeholder="Your Email"></label>
+    <br><br>
+    <label>Gender: </label>
+    <label><input type="radio" name="gender">Male</label>
+    <label><input type="radio" name="gender">Female</label>
+    <label><input type="radio" name="gender">Other</label>
+    <br><br>
+    <label>Interests: </label>
+    <label><input type="checkbox">Nutrition</label>
+    <label><input type="checkbox">Fitness/Exercise</label>
+    <br><br>
+    <label>Favourite Meal: <input type="text" placeholder="Meal you like"></label>
+    <br><br>
+    <label>Message:  <textarea placeholder="Feedback or comments""></textarea></label>
+    <br><br>
+    <label>Rate Us!: 
+        <select name = "Rating" id="choose">
+            <option value="5">Very Nice</option>
+            <option value="4">Nice</option>
+            <option value="3">Good</option>
+            <option value="2">Not Bad</option>
+            <option value="1">Bad</option>
+            <option value="0">Worst</option>
+
+        </select>
+    </label>
+    <br><br><br>
+    <button value="Submit" style="width: 150px; height: 60px;background-color: rgb(107, 170, 12);">Submit</button>
+    <button value="reset" style="width: 150px; height: 60px;background-color: rgb(107, 170, 12);">Reset</button>
+    
+   </form>
+    
+</body>
+</html>

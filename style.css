@@ -1,0 +1,31 @@
+body{
+    background-color: rgba(249, 238, 210) ;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+img{
+    width: 540px;
+    height: 350px;
+    
+}
+button{
+    width: 130px;
+    height: 30px;
+    background-color: rgba(134, 177, 2);
+    font-size: medium;
+    font-weight: bolder;
+    
+    
+}
+h1,h2{
+    color:rgba(134, 177, 2);
+    position: absolute;
+    left: 150px;
+    position: relative;
+    
+
+}
+a{
+    font-size: large;
+    font-style: oblique;
+    
+}
